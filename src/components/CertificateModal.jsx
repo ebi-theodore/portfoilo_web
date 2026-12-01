@@ -56,7 +56,8 @@ export default function CertificateModal({ certificate, onClose }) {
           {certificate.image ? (
             <img
               src={certificate.image}
-              alt={`${certificate.title} certificate`}
+              alt={`${certificate.title} certificate issued by ${certificate.issuer}`}
+              decoding="async"
               className="max-h-[65vh] w-auto object-contain rounded-lg border border-white/10 shadow-xl"
             />
           ) : (

@@ -72,7 +72,9 @@ export default function Projects() {
                     <div className="relative w-full h-full rounded-xl overflow-hidden border border-white/10 shadow-2xl group-hover:scale-105 transition-transform duration-500">
                       <img
                         src={project.image}
-                        alt={project.title}
+                        alt={`${project.title} - ${project.subtitle}`}
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover object-top"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#090d1f] via-transparent to-transparent opacity-60" />

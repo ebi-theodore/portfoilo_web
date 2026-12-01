@@ -90,7 +90,9 @@ export default function Certifications() {
                     >
                       <img
                         src={cert.image}
-                        alt={cert.title}
+                        alt={`${cert.title} certificate issued by ${cert.issuer}`}
+                        loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover object-center opacity-90 group-hover/img:opacity-100 group-hover/img:scale-105 transition-all duration-300"
                       />
                       <div className="absolute inset-0 bg-black/40 group-hover/img:bg-black/10 flex items-center justify-center transition-colors">

@@ -152,7 +152,10 @@ export default function Hero() {
                   <div className="relative mt-3 w-full h-[400px] sm:h-[460px] md:h-[490px] rounded-2xl overflow-hidden border border-white/10 bg-slate-950">
                     <img
                       src={personal.profileImage}
-                      alt="Ebi Theodore G - Profile Portrait"
+                      alt="Ebi Theodore G - AI Full-Stack Developer Portrait"
+                      loading="eager"
+                      fetchPriority="high"
+                      decoding="async"
                       className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
                     />
                     

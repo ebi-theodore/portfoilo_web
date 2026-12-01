@@ -1,3 +1,10 @@
+const assetUrl = (path) => {
+  const base = import.meta.env.BASE_URL || '/';
+  const cleanBase = base.endsWith('/') ? base : `${base}/`;
+  const cleanPath = path.replace(/^\/+/, '');
+  return encodeURI(`${cleanBase}${cleanPath}`);
+};
+
 export const portfolioData = {
   personal: {
     name: "Ebi Theodore G",
@@ -7,7 +14,7 @@ export const portfolioData = {
     statusBadge: "Second-Year B.E. Computer Science Student",
     location: "Chennai, India",
     institution: "Easwari Engineering College (SRM Group)",
-    profileImage: "/assets/profile_pic.png",
+    profileImage: assetUrl("assets/profile_pic.png"),
     bio: [
       "I hold a Diploma in Computer Science and am currently pursuing my B.E. in Computer Science and Engineering. My focus is on building intelligent, full-stack web applications that solve practical problems—combining modern front-end design with smart back-end logic.",
       "With hands-on experience spanning Python AI systems, Java desktop applications, responsive web interfaces, and modern data workflows, I actively ship practical software that bridges real-world needs with computational elegance."
@@ -169,7 +176,7 @@ export const portfolioData = {
         "Interactive wardrobe digitization for Tops, Bottoms & Footwear",
         "Clean, responsive desktop UI built with modern JavaFX components"
       ],
-      image: "/assets/projects/smartoutfit.png",
+      image: assetUrl("assets/projects/smartoutfit.png"),
       github: "https://github.com/ebi-theodore/Smartoutfit_matcher",
       demo: null,
       featured: true
@@ -225,7 +232,7 @@ export const portfolioData = {
         "Configurable size, border spacing, and Reed-Solomon error correction",
         "High-resolution PNG export for digital and print distribution"
       ],
-      image: "/assets/projects/modern_qr.png",
+      image: assetUrl("assets/projects/modern_qr.png"),
       github: "https://github.com/ebi-theodore/QR_generate-",
       demo: null,
       featured: true
@@ -269,7 +276,7 @@ export const portfolioData = {
       id: "nptel-iot",
       title: "Introduction to the Internet of Things",
       issuer: "NPTEL",
-      image: "/assets/certificate/image.png",
+      image: assetUrl("assets/certificate/image.png"),
       link: null,
       category: "IoT & Systems",
       badge: "NPTEL Elite"
@@ -279,7 +286,7 @@ export const portfolioData = {
       id: "msft-genai",
       title: "Career Essentials in Generative AI",
       issuer: "Microsoft & LinkedIn",
-      image: "/assets/brands/carrer_essentials_ai.png",
+      image: assetUrl("assets/brands/carrer_essentials_ai.png"),
       link: "https://www.linkedin.com/learning/certificates/c1c8d8c0fb4b50ec70d75af1e7426e79091a59ea9dc8c315337bdbfa4e6de132?contentTrackingId=i59xnDYESyCGxM0Mzux%2F4A%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product+",
       category: "AI & GenAI",
       badge: "Microsoft Certified"
@@ -289,7 +296,7 @@ export const portfolioData = {
       id: "li-copilot-work",
       title: "Learning Microsoft 365 Copilot for Work",
       issuer: "LinkedIn Learning",
-      image: "/assets/brands/Learning_Microsoft_365.png",
+      image: assetUrl("assets/brands/Learning_Microsoft_365.png"),
       link: "https://www.linkedin.com/learning/certificates/3f03ebaf79ede0a183365c4cad6a0cd715e9ed0ebda8cd35e7bd9275588bef50?contentTrackingId=AyJW4n1sQnqsvQSElw%2FFmQ%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product",
       category: "AI & GenAI",
       badge: "Microsoft 365"
@@ -299,7 +306,7 @@ export const portfolioData = {
       id: "li-genai-ethics",
       title: "Ethics in the Age of Generative AI",
       issuer: "LinkedIn Learning",
-      image: "/assets/brands/Ethics_in _the_Age.png",
+      image: assetUrl("assets/brands/Ethics_in _the_Age.png"),
       link: "https://www.linkedin.com/learning/certificates/83e4545a971c0ed8bcab5fa13b3d64fe235e46b90dad8366787415b5bfdf26f9?trk=share_certificate&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BojbLQTZSTpudiq%2FPdb9HqA%3D%3D",
       category: "AI & GenAI",
       badge: "AI Ethics"
@@ -309,7 +316,7 @@ export const portfolioData = {
       id: "li-genai-partnership",
       title: "Generative AI: From Prompts to Partnership",
       issuer: "LinkedIn Learning",
-      image: "/assets/brands/Generative_AI.png",
+      image: assetUrl("assets/brands/Generative_AI.png"),
       link: "https://www.linkedin.com/learning/certificates/96bb99db31a14b389dcf5f7e7161997af96e6a83d8d5599a14e38485867f57dc?contentTrackingId=nB5dEfqmQw%2BkmM3dOx4s%2BA%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product",
       category: "AI & GenAI",
       badge: "Prompt Engineering"
@@ -319,7 +326,7 @@ export const portfolioData = {
       id: "li-ai-literacy",
       title: "Your Top AI Questions Answered: AI Literacy for Everyone",
       issuer: "LinkedIn Learning",
-      image: "/assets/brands/Your_Top_AI_Questions.png",
+      image: assetUrl("assets/brands/Your_Top_AI_Questions.png"),
       link: "https://www.linkedin.com/learning/certificates/171844bae229211834ed983872c6bb8277db2ad4153699352147bdc2add69cee?trk=share_certificate&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BeC%2F444r7Tyq43j%2FIk98miQ%3D%3D",
       category: "AI & GenAI",
       badge: "AI Literacy"
@@ -329,7 +336,7 @@ export const portfolioData = {
       id: "nptel-mis",
       title: "Management Information System",
       issuer: "NPTEL",
-      image: "/assets/certificate/mis.png",
+      image: assetUrl("assets/certificate/mis.png"),
       link: null,
       category: "IoT & Systems",
       badge: "NPTEL Verified"
@@ -339,7 +346,7 @@ export const portfolioData = {
       id: "li-everyday-ai",
       title: "Everyday AI Concepts",
       issuer: "LinkedIn Learning",
-      image: "/assets/brands/Everyday_AI_Concepts.png",
+      image: assetUrl("assets/brands/Everyday_AI_Concepts.png"),
       link: "https://www.linkedin.com/learning/certificates/696f651f88eec1371a10bc1a9f88999052c09ab058283333a869ec8a5f80dfac?contentTrackingId=SxrjlJNIRVm5MoycPE%2Fb1w%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product",
       category: "AI & GenAI",
       badge: "AI Fundamentals"
@@ -349,7 +356,7 @@ export const portfolioData = {
       id: "stanford-codeinplace",
       title: "Introduction to Programming Using Python",
       issuer: "Code in Place (Stanford University)",
-      image: "/assets/certificate/codeinplace.png",
+      image: assetUrl("assets/certificate/codeinplace.png"),
       link: null,
       category: "Programming & Web",
       badge: "Stanford Community"
@@ -359,7 +366,7 @@ export const portfolioData = {
       id: "tamil-tech-gemini",
       title: "Build Your First AI Assistant with Python & Gemini API",
       issuer: "Tamil Technology",
-      image: "/assets/certificate/tamiltech.png",
+      image: assetUrl("assets/certificate/tamiltech.png"),
       link: null,
       category: "AI & GenAI",
       badge: "Gemini API Assistant"
@@ -369,7 +376,7 @@ export const portfolioData = {
       id: "google-gemini",
       title: "Gemini Certified University Student",
       issuer: "Google for Education",
-      image: "/assets/brands/gemini_university.png",
+      image: assetUrl("assets/brands/gemini_university.png"),
       link: "https://edu.google.accredible.com/e3bf0ba5-34a5-45c0-a052-0a153e6eccad#acc.NgtuT4kZ",
       category: "AI & GenAI",
       badge: "Google Certified"
@@ -379,7 +386,7 @@ export const portfolioData = {
       id: "guvi-chatgpt",
       title: "ChatGPT for Everyone",
       issuer: "HCL GUVI",
-      image: "/assets/brands/ChatGPT_for_Everyone.png",
+      image: assetUrl("assets/brands/ChatGPT_for_Everyone.png"),
       link: "https://www.guvi.in/share-certificate/Vx5L59575847112peA",
       category: "AI & GenAI",
       badge: "GUVI Certified"
@@ -389,7 +396,7 @@ export const portfolioData = {
       id: "anna-univ-kode-wars",
       title: "Kurukshetra 2026 (K!26) K!ode Wars",
       issuer: "Anna University Chennai",
-      image: "/assets/certificate/anna.png",
+      image: assetUrl("assets/certificate/anna.png"),
       link: null,
       category: "Competitions & Honors",
       badge: "Anna University"
@@ -399,7 +406,7 @@ export const portfolioData = {
       id: "ai-impact-summit",
       title: "Certificate of Participation — AI Impact Summit Buildathon",
       issuer: "India AI Impact Summit 2026 / GUVI",
-      image: "/assets/brands/AI_Impact_Summit_Buildathon.png",
+      image: assetUrl("assets/brands/AI_Impact_Summit_Buildathon.png"),
       link: "https://www.guvi.in/share-certificate/8M7nA1T7F86206k8Pt",
       category: "Competitions & Honors",
       badge: "National Summit"
@@ -409,7 +416,7 @@ export const portfolioData = {
       id: "coursera-dataviz",
       title: "Overview of Data Visualization",
       issuer: "Coursera",
-      image: "/assets/brands/Data_visualization.png",
+      image: assetUrl("assets/brands/Data_visualization.png"),
       link: "https://www.coursera.org/account/accomplishments/verify/TGVLXNR4Z42V",
       category: "Programming & Web",
       badge: "Coursera Verified"
@@ -419,7 +426,7 @@ export const portfolioData = {
       id: "harvard-cs50p",
       title: "CS50P – Introduction to Programming with Python",
       issuer: "Harvard University",
-      image: "/assets/certificate/harvard.png",
+      image: assetUrl("assets/certificate/harvard.png"),
       link: null,
       category: "Programming & Web",
       badge: "Harvard Verified"
@@ -429,7 +436,7 @@ export const portfolioData = {
       id: "guvi-star",
       title: "HCL GUVI STaR (Scholarship Test and Rewards)",
       issuer: "HCL GUVI",
-      image: "/assets/brands/HCL_GUVI_STAR.png",
+      image: assetUrl("assets/brands/HCL_GUVI_STAR.png"),
       link: "https://www.guvi.in/share-certificate/H3131s063g85737Wl6",
       category: "Competitions & Honors",
       badge: "GUVI STaR Scholar"
@@ -439,7 +446,7 @@ export const portfolioData = {
       id: "guvi-cloud",
       title: "Introduction to Cloud Computing",
       issuer: "HCL GUVI",
-      image: "/assets/brands/Introduction_to_cloud_computer.png",
+      image: assetUrl("assets/brands/Introduction_to_cloud_computer.png"),
       link: "https://www.guvi.in/share-certificate/143CIj06h7S561WE48",
       category: "Programming & Web",
       badge: "Cloud Certified"
@@ -449,7 +456,7 @@ export const portfolioData = {
       id: "simplilearn-prompt",
       title: "Introduction to Prompt Engineering",
       issuer: "Simplilearn",
-      image: "/assets/certificate/simplelearn.png",
+      image: assetUrl("assets/certificate/simplelearn.png"),
       link: null,
       category: "AI & GenAI",
       badge: "Simplilearn"
@@ -459,7 +466,7 @@ export const portfolioData = {
       id: "guvi-html-css-project",
       title: "HTML CSS Project",
       issuer: "HCL GUVI",
-      image: "/assets/brands/HTML&CSS.png",
+      image: assetUrl("assets/brands/HTML&CSS.png"),
       link: "https://www.guvi.in/share-certificate/113Q4q69ncYk4G3978",
       category: "Programming & Web",
       badge: "Web Project"
@@ -469,7 +476,7 @@ export const portfolioData = {
       id: "mongodb-crud",
       title: "CRUD Operations in MongoDB",
       issuer: "MongoDB (Credly)",
-      image: "/assets/brands/CRUD_opertion.png",
+      image: assetUrl("assets/brands/CRUD_opertion.png"),
       link: "https://www.credly.com/badges/2251ebcf-63b1-4999-a944-28ed55e75ae1/public_url",
       category: "Programming & Web",
       badge: "MongoDB Credly"
@@ -479,7 +486,7 @@ export const portfolioData = {
       id: "iit-bombay-html",
       title: "HTML Web Development",
       issuer: "IIT Bombay (Spoken Tutorial, EduPyramids, SINE)",
-      image: "/assets/certificate/iitbom.png",
+      image: assetUrl("assets/certificate/iitbom.png"),
       link: null,
       category: "Programming & Web",
       badge: "IIT Bombay"
@@ -489,7 +496,7 @@ export const portfolioData = {
       id: "guvi-python",
       title: "Python Programming",
       issuer: "HCL GUVI",
-      image: "/assets/brands/Python_Programmer.png",
+      image: assetUrl("assets/brands/Python_Programmer.png"),
       link: "https://www.guvi.in/share-certificate/831b0K684nN7LZ5X73",
       category: "Programming & Web",
       badge: "Python Certified"
@@ -499,7 +506,7 @@ export const portfolioData = {
       id: "guvi-copilot",
       title: "Microsoft Copilot Certification",
       issuer: "HCL GUVI",
-      image: "/assets/brands/Microsofr_copilot.png",
+      image: assetUrl("assets/brands/Microsofr_copilot.png"),
       link: "https://www.guvi.in/verify-certificate.html?id=8B730mT6wF3d151Pe9&course=microsoftcopilot",
       category: "AI & GenAI",
       badge: "Copilot Specialist"
@@ -509,7 +516,7 @@ export const portfolioData = {
       id: "li-copilot-bizchat",
       title: "Learning Microsoft 365 Copilot and Business Chat",
       issuer: "LinkedIn Learning",
-      image: "/assets/brands/Learning_Microsoft_Chat.png",
+      image: assetUrl("assets/brands/Learning_Microsoft_Chat.png"),
       link: "https://www.linkedin.com/learning/certificates/161697816ebb8757f27e03298ebc91b7153b3059ae80cbfba63d9da9e984d5af/",
       category: "AI & GenAI",
       badge: "Business Chat"
@@ -519,7 +526,7 @@ export const portfolioData = {
       id: "udemy-html",
       title: "Become HTML Hero",
       issuer: "Udemy",
-      image: "/assets/certificate/Udemy.png",
+      image: assetUrl("assets/certificate/Udemy.png"),
       link: null,
       category: "Programming & Web",
       badge: "Udemy Verified"
@@ -529,7 +536,7 @@ export const portfolioData = {
       id: "hp-ai-beginner",
       title: "AI for Beginners",
       issuer: "HP LIFE",
-      image: "/assets/certificate/HP.png",
+      image: assetUrl("assets/certificate/HP.png"),
       link: null,
       category: "AI & GenAI",
       badge: "HP Foundation"
@@ -539,7 +546,7 @@ export const portfolioData = {
       id: "hackerrank-js",
       title: "JavaScript (Basic) Skill Assessment",
       issuer: "HackerRank",
-      image: "/assets/certificate/hackrack.png",
+      image: assetUrl("assets/certificate/hackrack.png"),
       link: null,
       category: "Programming & Web",
       badge: "HackerRank Gold"
