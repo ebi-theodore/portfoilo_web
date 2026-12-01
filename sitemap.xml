@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://ebi-theodore.github.io/portfoilo_web/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ebi-theodore.github.io/portfoilo_web/assets/profile_pic.png</image:loc>
+      <image:title>Ebi Theodore G - AI Full-Stack Developer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ebi-theodore.github.io/portfoilo_web/assets/projects/smartoutfit.png</image:loc>
+      <image:title>Smart OutFit Matcher - JavaFX Desktop Application</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ebi-theodore.github.io/portfoilo_web/assets/projects/modern_qr.png</image:loc>
+      <image:title>Modern QR Generation - Python Desktop Application</image:title>
+    </image:image>
+  </url>
+</urlset>

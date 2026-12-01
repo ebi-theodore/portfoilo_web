@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ebi-theodore.github.io/portfoilo_web/sitemap.xml
