@@ -1,0 +1,27 @@
+{
+  "name": "Ebi Theodore G",
+  "short_name": "Ebi Theodore",
+  "description": "Portfolio of Ebi Theodore G — AI Full-Stack Developer & Software Engineer",
+  "start_url": "/portfoilo_web/",
+  "scope": "/portfoilo_web/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#030712",
+  "icons": [
+    {
+      "src": "/portfoilo_web/favicon-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/portfoilo_web/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/portfoilo_web/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
